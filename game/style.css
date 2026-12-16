@@ -1,0 +1,51 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: grid; place-items: center;
+  background: radial-gradient(1200px 700px at 50% -10%, #2b4a73, #101d30 70%);
+  color: #f4ecd9; font-family: Georgia, 'Times New Roman', serif;
+}
+#app { width: 1180px; padding: 18px 20px 14px; position: relative; }
+header { display: flex; align-items: baseline; gap: 18px; }
+h1 { margin: 0; font-size: 40px; letter-spacing: .5px; color: #ffd98a; text-shadow: 0 2px 0 #7a4d12; }
+.sub { margin: 0; font-size: 17px; color: #cfe0f2; font-style: italic; }
+#hud { display: flex; gap: 10px; align-items: stretch; margin: 14px 0 12px; }
+.stat {
+  background: rgba(255,255,255,.08); border: 1px solid rgba(255,217,138,.35);
+  border-radius: 12px; padding: 7px 14px; min-width: 104px; text-align: center;
+}
+.stat span { display: block; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #a9c2dd; }
+.stat strong { font-size: 24px; color: #fff; }
+.stat.big { background: #ffd98a; border-color: #ffd98a; }
+.stat.big span { color: #7a4d12; }
+.stat.big strong { color: #40260a; font-size: 30px; }
+button {
+  font: inherit; cursor: pointer; border-radius: 12px; border: 1px solid rgba(255,217,138,.5);
+  background: #1d3554; color: #ffe9bb; padding: 8px 16px; font-size: 16px;
+}
+button:hover { background: #27476e; }
+button.active { background: #ffd98a; color: #40260a; font-weight: bold; }
+#hintBtn { margin-left: auto; font-size: 18px; }
+#panels { display: flex; gap: 16px; }
+figure { margin: 0; }
+figcaption { text-align: center; letter-spacing: 4px; font-size: 13px; color: #ffd98a; margin-bottom: 6px; }
+canvas {
+  display: block; width: 562px; height: 402px; border-radius: 14px; cursor: crosshair;
+  border: 3px solid rgba(255,217,138,.55); box-shadow: 0 14px 34px rgba(0,0,0,.45);
+  background: #87b5d9;
+}
+#bar { display: flex; align-items: center; gap: 14px; margin-top: 14px; }
+#levels { display: flex; gap: 8px; }
+#dots { display: flex; gap: 7px; margin: 0 auto; }
+.dot { width: 16px; height: 16px; border-radius: 50%; border: 2px solid #ffd98a; background: transparent; }
+.dot.on { background: #7ee2a0; border-color: #7ee2a0; box-shadow: 0 0 10px #7ee2a0; }
+#message { font-size: 18px; margin: 12px 0 2px; color: #ffe9bb; min-height: 24px; }
+.keys { margin: 0; color: #93aecb; font-size: 14px; }
+#win {
+  position: absolute; inset: 150px 300px auto; text-align: center; padding: 30px;
+  background: rgba(16,29,48,.94); border: 2px solid #ffd98a; border-radius: 20px;
+  box-shadow: 0 24px 60px rgba(0,0,0,.6);
+}
+#win h2 { margin: 0 0 8px; font-size: 38px; color: #7ee2a0; }
+#win p { font-size: 19px; }
+#win button { font-size: 19px; padding: 10px 22px; }
+</style>
